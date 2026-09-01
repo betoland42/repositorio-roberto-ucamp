@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Interfaz estática de Google creada con HTML5 y CSS." />
+    <title>Google</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <!-- Encabezado: navegación principal y perfil -->
+    <header class="site-header">
+      <nav class="top-navigation" aria-label="Navegación principal">
+        <a href="#">Gmail</a>
+        <a href="#">Imágenes</a>
+
+        <a class="apps-button" href="#" aria-label="Aplicaciones de Google" title="Aplicaciones de Google">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="5" cy="5" r="1.5" />
+            <circle cx="12" cy="5" r="1.5" />
+            <circle cx="19" cy="5" r="1.5" />
+            <circle cx="5" cy="12" r="1.5" />
+            <circle cx="12" cy="12" r="1.5" />
+            <circle cx="19" cy="12" r="1.5" />
+            <circle cx="5" cy="19" r="1.5" />
+            <circle cx="12" cy="19" r="1.5" />
+            <circle cx="19" cy="19" r="1.5" />
+          </svg>
+        </a>
+
+        <a class="profile-button" href="#" aria-label="Cuenta de Google" title="Cuenta de Google">R</a>
+      </nav>
+    </header>
+
+    <!-- Contenido central: logotipo, búsqueda y botones -->
+    <main>
+      <section class="search-section" aria-labelledby="google-logo">
+        <h1 id="google-logo" class="google-logo" aria-label="Google">
+          <span class="blue">G</span><span class="red">o</span><span class="yellow">o</span><span class="blue">g</span><span class="green">l</span><span class="red">e</span>
+        </h1>
+
+        <form class="search-form" action="https://www.google.com/search" method="get" role="search">
+          <div class="search-box">
+            <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="6.5" />
+              <path d="m16 16 4.5 4.5" />
+            </svg>
+
+            <label class="visually-hidden" for="search-input">Buscar en Google</label>
+            <input id="search-input" name="q" type="search" autocomplete="off" />
+
+            <button class="icon-button" type="button" aria-label="Búsqueda por voz" title="Búsqueda por voz">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#4285f4" d="M12 15.4a3.2 3.2 0 0 0 3.2-3.2V5.4a3.2 3.2 0 1 0-6.4 0v6.8a3.2 3.2 0 0 0 3.2 3.2Z" />
+                <path fill="#34a853" d="M12 18.8v3.1h-2.2v1.6h4.4v-1.6H12v-3.1Z" />
+                <path fill="#fbbc04" d="M6.2 12.1H4.5c0 3.5 2.5 6.4 5.8 7v-1.8a5.3 5.3 0 0 1-4.1-5.2Z" />
+                <path fill="#ea4335" d="M19.5 12.1h-1.7a5.3 5.3 0 0 1-4.1 5.2v1.8c3.3-.6 5.8-3.5 5.8-7Z" />
+              </svg>
+            </button>
+
+            <button class="icon-button" type="button" aria-label="Búsqueda por imagen" title="Búsqueda por imagen">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#4285f4" d="M7 5.5 8.2 3h7.6L17 5.5h2.5A2.5 2.5 0 0 1 22 8v9.5a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 17.5V8a2.5 2.5 0 0 1 2.5-2.5H7Zm5 3.1a4.2 4.2 0 1 0 0 8.4 4.2 4.2 0 0 0 0-8.4Z" />
+                <circle cx="12" cy="12.8" r="2.4" fill="#34a853" />
+                <circle cx="18.3" cy="8.7" r="1.1" fill="#ea4335" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="search-actions">
+            <button type="submit">Buscar con Google</button>
+            <button type="button">Voy a tener suerte</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <!-- Pie de página: ubicación y enlaces informativos -->
+    <footer class="site-footer">
+      <p class="country">México</p>
+      <nav class="footer-navigation" aria-label="Enlaces del pie de página">
+        <div class="footer-group">
+          <a href="#">Sobre Google</a>
+          <a href="#">Publicidad</a>
+          <a href="#">Negocios</a>
+          <a href="#">Cómo funciona la Búsqueda</a>
+        </div>
+        <div class="footer-group">
+          <a href="#">Privacidad</a>
+          <a href="#">Condiciones</a>
+          <a href="#">Preferencias</a>
+        </div>
+      </nav>
+    </footer>
+  </body>
+</html>
